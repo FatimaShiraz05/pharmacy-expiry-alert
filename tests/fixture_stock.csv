@@ -1,0 +1,16 @@
+sku,product,batch,expiry_date,qty,unit_cost_rm
+P001,Paracetamol 500mg,B1,2026-12-01,10,0.50
+P001,Paracetamol 500mg,B2,2026-12-20,100,0.50
+P001,Paracetamol 500mg,B3,2027-06-01,200,0.45
+A010,Amoxicillin 250mg,X9,2027-01-05,30,1.20
+A010,Amoxicillin 250mg,X10,2027-01-06,40,1.20
+V200,Vitamin C 1000mg,V1,2027-03-06,12,2.35
+V200,Vitamin C 1000mg,V2,2027-03-07,5,2.35
+C300,Cough syrup 100ml,S1,2026-12-06,8,6.90
+C300,Cough syrup 100ml,S0,2026-12-05,0,6.90
+p001,Paracetamol 500mg,b2,2027-01-01,5,0.50
+D400,Bad date item,D1,2027-13-01,5,1.00
+D400,Bad date item,D2,06/01/2027,5,1.00
+E500,Negative qty,E1,2027-05-01,-3,1.00
+E500,Text qty,E2,2027-05-01,ten,1.00
+E500,Bad cost,E3,2027-05-01,5,abc
